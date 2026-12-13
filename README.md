@@ -31,6 +31,7 @@ Full system on 150 test sentences:
 
 ## Run the demo
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Tahir64506/urdu-voice-symptom-classifier/blob/main/10_demo/step12_demo.ipynb)
+Click the button, choose **Runtime > Change runtime type > T4 GPU**, then **Runtime > Run all**. After a few minutes a temporary `gradio.live` link appears in the last cell. Open it, then record your symptoms in Urdu or click an example clip.
 
 ## Rebuild the evaluation
     pip install numpy pandas matplotlib scikit-learn
