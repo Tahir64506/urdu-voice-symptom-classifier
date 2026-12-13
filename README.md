@@ -30,7 +30,7 @@ Full system on 150 test sentences:
 ![End-to-end accuracy](results/figures/5_end_to_end.png)
 
 ## Run the demo
-Open `10_demo/step12_demo.ipynb` in Google Colab, choose a T4 GPU and run all cells. A temporary `gradio.live` link appears in the last cell.
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Tahir64506/urdu-voice-symptom-classifier/blob/main/10_demo/step12_demo.ipynb)
 
 ## Rebuild the evaluation
     pip install numpy pandas matplotlib scikit-learn
