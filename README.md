@@ -4,7 +4,7 @@
 
 **Speak your symptoms in Urdu. Get three possible conditions with health information.**
 
-![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
+
 [![Model](https://img.shields.io/badge/Model-Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Tahir64506/biobert-urdu-symptoms)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Tahir64506/urdu-voice-symptom-classifier/blob/main/10_demo/step12_demo.ipynb)
 
