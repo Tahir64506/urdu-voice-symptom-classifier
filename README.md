@@ -99,7 +99,27 @@ Of the 57 audio errors, 27 come from translation, 27 from speech and only 3 from
 | `10_demo` | Gradio app |
 | `results` | Saved outputs and figures |
 
-Some notebooks save files to Google Drive. Change the folder paths to your own.
+## ▶️ Run the steps yourself
+
+Open a notebook in Colab (**File > Open notebook > GitHub**, then paste this repo's link). Each one runs on its own.
+
+| Step | What to run | GPU |
+|---|---|---|
+| BioBERT training | `3_classifier/step5_biobert.ipynb` | T4 |
+| Speech to text | `4_speech/step6_whisper.ipynb` | T4 |
+| Translation | `5_translation/step7_translation.ipynb` | T4 recommended |
+| Urdu test set | `6_test_set/step8_urdu_test_set.ipynb` | T4 |
+| Retrieval | `7_retrieval/step9_retrieval.ipynb` | Not needed |
+| Full pipeline | `8_pipeline/step10_pipeline_v2.ipynb` | T4 |
+
+Google Drive is optional. In `step5_biobert.ipynb` and `step10_pipeline_v2.ipynb`, set `SAVE_TO_DRIVE = True` to keep files in your own Drive.
+
+For the baselines, unzip `1_data/ddxplus_sentences_hard.zip` into a folder, then run:
+
+```bash
+pip install -r requirements.txt
+python 2_baselines/baselines.py --data <that folder>
+```
 
 ## 🔁 Rebuild the evaluation
 
